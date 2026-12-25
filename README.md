@@ -13,7 +13,7 @@ Full-stack developer based in Karachi, Pakistan. I build open-source developer t
 
 ### Tech
 
-TypeScript, Python, PHP, VS Code Extension API, WordPress
+TypeScript, Python, PHP, VS Code Extension API, WordPress, Shopify apps.
 
 ### Contact
 
