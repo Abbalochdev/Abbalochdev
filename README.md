@@ -17,4 +17,4 @@ TypeScript, Python, PHP, VS Code Extension API, WordPress
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/abasitfazal/) · [X](https://x.com/a_basitfazal)
+· [X](https://x.com/a_basitfazal)
